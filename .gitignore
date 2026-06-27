@@ -1,0 +1,34 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Vite / React build outputs
+dist/
+dist-ssr/
+*.local
+
+# Python Virtual Environment
+python_backend/venv/
+python_backend/__pycache__/
+python_backend/.pytest_cache/
+python_backend/models/
+*.pyc
+
+# Local Environment variables
+.env
+.env.production
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# User Uploads
+backend/uploads/
+
